@@ -1,12 +1,8 @@
-public class Boeing extends Avion{
-    private int maxPassengers;
+public class Boeing extends AvionDeCalatori{
 
     public Boeing(String planeID ,int totalEnginePower, int maxPassengers)
     {
-        super(planeID,totalEnginePower);
-        this.maxPassengers = maxPassengers;
+        super(planeID,totalEnginePower, maxPassengers);
     }
 
-    public int getMaxPassengers()
-    {return maxPassengers;}
 }

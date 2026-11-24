@@ -1,10 +1,12 @@
-public class ProjectOpenSource extends Project implements Risky{
+public class ProjectOpenSource extends Project {
     private String mailingList;
-    public ProjectOpenSource(String title, String objective, int managerAge , String managerName,long fund, String mailingList)
-    {
-        super(title,objective,managerAge,managerName,fund);
-        this.mailingList = mailingList;
-    }
+
+    // public ProjectOpenSource(String title, String objective, int managerAge , String managerName,long fund, String mailingList)
+    // {
+    //     super(title,objective,managerAge,managerName,fund);
+    //     this.mailingList = mailingList;
+    // }
+
     public ProjectOpenSource(String title, String objective, Programmer p,long fund, String mailingList)
     {
         super(title,objective,p,fund);

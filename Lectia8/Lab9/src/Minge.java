@@ -35,9 +35,11 @@ public class Minge {
         if(y == 0 || y ==50)
             throw new ExceptieOut("OUT");
         if((x == 0) && (y>=20 && y<=30))
-            throw new ExceptieGoalEchipa1("GOAL ech1");
+            {goalEchipa1++;
+            throw new ExceptieGoal("GOAL ech1");}
         if((x == 100) && (y>=20 && y<=30))
-            throw new ExceptieGoalEchipa2("GOAL ech2");
+            {goalEchipa2++;   
+            throw new ExceptieGoal("GOAL ech2");}
         if((x == 0 || x == 100) && ((y>=0 && y<=20) || (y>=30 && y <=100)))
             throw new ExceptieCorner("CORNER");
     }

@@ -5,6 +5,9 @@ public class Joc {
     private int nrGoalEchipa2;
     private int nrCorner;
     private int nrOut;
+    private int goalEchipa1;
+    private int goalEchipa2;
+
 
     public Joc(String echipa1, String echipa2)
     {
@@ -39,17 +42,17 @@ public class Joc {
             }
             catch (ExceptieGoalEchipa1 e){
                 System.out.println("GOAL ECHIPA: " + echipa1);
+                nrGoalEchipa1++;
                 minge = new Minge(50, 25);
             }
             catch (ExceptieGoalEchipa2 e){
                 System.out.println("GOAL ECHIPA: "+ echipa2);
+                nrGoalEchipa2++;
                 minge = new Minge(50 , 25);
             }
         }
         nrOut = ExceptieOut.getInstanceNo();
         nrCorner = ExceptieCorner.getInstanceNo();
-        nrGoalEchipa1 = ExceptieGoalEchipa1.getInstanceNo();
-        nrGoalEchipa2 = ExceptieGoalEchipa2.getInstanceNo();
     }
 
     public String toString()
